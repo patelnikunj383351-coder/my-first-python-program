@@ -1,3 +1,7 @@
-print("Hi, my name is Nikunj")
-print("I am studying at DDU")
-print("I am a BTech IT student")
+
+git init
+git add .
+git commit -m "My first Python project"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/my-first-python-program.git
+git push -u origin main
